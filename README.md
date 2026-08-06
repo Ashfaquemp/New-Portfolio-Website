@@ -76,10 +76,6 @@ Portfolio/
 │
 ├── index.html
 ├── landing.html
-├── blog-single.html
-├── blog-standard.html
-├── blog-two-columns.html
-├── blog-three-columns.html
 └── README.md
 ```
 
